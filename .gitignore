@@ -1,0 +1,19 @@
+# Dependências e builds
+/vendor/
+*.log
+
+# Configuração local (crie uma cópia local sem commitar)
+config/conexao.php
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads de usuários (não versionar mídias)
+uploads/*
+!uploads/.gitkeep

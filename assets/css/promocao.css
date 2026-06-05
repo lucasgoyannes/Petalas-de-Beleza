@@ -1,0 +1,197 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: #e59eaa;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.logo {
+    background-color: white;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo {
+    font-size: 175%;
+    font-family: 'Dancing Script', cursive;
+    margin-left: 10px;
+}
+
+nav {
+    background-color: rgb(192, 112, 138);
+    padding: 10px 0;
+}
+
+.menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+.menu-right {
+    list-style-type: none;
+    padding: 0;
+    margin-left: auto;
+    display: flex;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+.promocao-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.promocao-intro h2 {
+    font-size: 36px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.promocao-intro p {
+    font-size: 18px;
+    color: #333;
+}
+
+.promocoes-lista {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.promocao-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.promocao-item:hover {
+    transform: scale(1.05);
+}
+
+.promocoes {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    background-color: palevioletred;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.promocoes:hover {
+    background-color: pink;
+    transform: scale(1.1);
+}
+
+footer {
+    background-color: #e59eaa;
+    color: white;
+    width: 100%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.footer-info {
+    text-align: left;
+}
+
+.pagamento-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.pagamento-container p {
+    margin-right: 10px;
+}
+
+.botao {
+    padding: 10px 16px;
+    background-color: #d48db8;
+    color: #5a4b4b;
+    border: 1px solid #d48db8;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-right: 95%;
+}
+
+.botao:hover {
+    background-color: #d48db8;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.botao:active {
+    background-color: #b46796;
+    transform: scale(0.98);
+}
+
+.bem-vindo {
+    color: white;
+    font-size: 20px;
+    font-family: 'Dancing Script', cursive;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin-right: 15px;
+    text-transform: capitalize;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.bem-vindo:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: scale(1.1);
+}

@@ -1,0 +1,193 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: #e59eaa;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.logo {
+    background-color: white;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.titulo {
+    font-size: 175%;
+    font-family: 'Dancing Script', cursive;
+    margin-left: 10px;
+    text-align: left;
+    line-height: 1.2;
+    display: inline-block;
+}
+
+nav {
+    background-color: rgb(192, 112, 138);
+    padding: 10px 0;
+}
+
+.menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+.menu-right {
+    list-style-type: none;
+    padding: 0;
+    margin-left: auto;
+    display: flex;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+#user-info {
+    color: white;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.btn-header {
+    background-color: palevioletred;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.btn-header:hover {
+    background-color: pink;
+}
+
+.hidden {
+    display: none;
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Dancing Script', cursive;
+    margin: 20px 0;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.form-agendamento {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.btn-agendar {
+    width: 100%;
+    padding: 10px;
+    background-color: palevioletred;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-agendar:hover {
+    background-color: pink;
+}
+
+footer {
+    background-color: #e59eaa;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pagamento-container {
+    display: flex;
+    align-items: center;
+}
+
+.bem-vindo {
+    color: white;
+    font-size: 20px;
+    font-family: 'Dancing Script', cursive;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin-right: 15px;
+    text-transform: capitalize;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.bem-vindo:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: scale(1.1);
+}
+
+
