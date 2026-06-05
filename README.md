@@ -114,17 +114,3 @@ Após importar o banco, use as credenciais padrão para acessar o painel admin:
 - **Senha:** `admin123`
 
 > ⚠️ Troque a senha após o primeiro login.
-
----
-
-## Melhorias Implementadas em Relação ao Original
-
-- Estrutura de pastas reorganizada (`assets/css`, `assets/js`, `assets/img`)
-- Conexão com banco centralizada em `config/conexao.php` (sem duplicação)
-- Nomes de arquivos padronizados (lowercase com hífens)
-- Bug corrigido: select de serviços no agendamento usava dados errados
-- Bug corrigido: query `FROM servico` corrigida para `FROM servicos`
-- Removidos `echo` de debug expostos no código
-- Imagens com espaços no nome renomeadas
-- Schema SQL documentado em `database.sql`
-- `.gitignore` configurado corretamente
